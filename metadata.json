@@ -1,0 +1,6 @@
+{
+  "name": "EcoTrack - Receipt & Waste Footprint Tracker",
+  "description": "Scan grocery receipts, track reusable alternatives, analyze carbon footprints, compete on social leaderboards, and reduce daily waste with AI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

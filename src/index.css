@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #F1F5F2;
+    color: #2D3A30;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+  .dark body {
+    background-color: #1A2E1C;
+    color: #F1F5F2;
+  }
+}
+
+/* Geometric Balance Custom Color & Utility Helpers */
+.bg-geometric-bg { background-color: #F1F5F2; }
+.dark .bg-geometric-bg { background-color: #1A2E1C; }
+
+.bg-geometric-card { background-color: #FFFFFF; }
+.dark .bg-geometric-card { background-color: #2D3A30; }
+
+.border-geometric { border-color: #E0E8E2; }
+.dark .border-geometric { border-color: #3D4D41; }
+
+.text-geometric-primary { color: #1A2E1C; }
+.dark .text-geometric-primary { color: #FFFFFF; }
+
+.text-geometric-muted { color: #7A8C7F; }
+.dark .text-geometric-muted { color: #8FB996; }
+
+.bg-forest-primary { background-color: #4A7C59; }
+.text-forest-primary { color: #4A7C59; }
+
+.bg-forest-sage { background-color: #8FB996; }
+.text-forest-sage { color: #8FB996; }
+
+.bg-forest-dark { background-color: #2D3A30; }
+
+.bg-peach-accent { background-color: #F9D4BB; }
+.text-peach-dark { color: #7A4B2E; }
+.border-peach { border-color: #F0C4A5; }
